@@ -25,8 +25,8 @@ quadrantChart
 
 | Persona | Scope | Output style | Default model | Best used |
 |---|---|---|---|---|
-| `principal` | Broadest | Structured sections | `claude-opus-4.6` | First-pass review |
-| `design` | Broad | Formal verdict | `claude-opus-4.6` | Final gate |
+| `principal` | Broadest | Structured sections | `claude-opus-4.8` | First-pass review |
+| `design` | Broad | Formal verdict | `claude-opus-4.8` | Final gate |
 | `complexity` | Narrow | Advisory findings | `claude-sonnet-4.6` | Mid-review audit |
 | `security` | Narrow | Risk identification | `claude-sonnet-4.6` | Mid-review audit |
 
@@ -42,7 +42,7 @@ architecture_prompts principal          # read-only review
 architecture_prompts principal --review # read-only + saves findings to reviews/
 ```
 
-**Default model:** `github-copilot/claude-opus-4.6` — override with `--model`
+**Default model:** `github-copilot/claude-opus-4.8` — override with `--model`
 
 **Full prompt:**
 
@@ -99,7 +99,7 @@ architecture_prompts design          # read-only review
 architecture_prompts design --review # read-only + saves findings to reviews/
 ```
 
-**Default model:** `github-copilot/claude-opus-4.6` — override with `--model`
+**Default model:** `github-copilot/claude-opus-4.8` — override with `--model`
 
 **Full prompt:**
 

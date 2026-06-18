@@ -95,7 +95,7 @@ ARGUMENTS:
 OPTIONS:
   -m, --model <PROVIDER/MODEL>
                 Override the default LLM model for this persona
-                (e.g., github-copilot/claude-opus-4.6).
+                (e.g., github-copilot/claude-opus-4.8).
                 If omitted, each persona uses its built-in default.
       --full   Launch opencode with full permissions (conflicts with --review)
       --review Run in review mode: read-only + can write findings to reviews/
@@ -125,8 +125,8 @@ OPTIONS:
 
 | Persona | Default model | When to use |
 |---|---|---|
-| `principal` | `claude-opus-4.6` | Broad system-level review — scalability, reliability, trade-offs, failure modes |
-| `design` | `claude-opus-4.6` | Formal gate review — renders an Accept / Accept with concerns / Reject verdict |
+| `principal` | `claude-opus-4.8` | Broad system-level review — scalability, reliability, trade-offs, failure modes |
+| `design` | `claude-opus-4.8` | Formal gate review — renders an Accept / Accept with concerns / Reject verdict |
 | `complexity` | `claude-sonnet-4.6` | Complexity audit — identifies accidental complexity and unjustified component count |
 | `security` | `claude-sonnet-4.6` | Trust boundary review — AuthN/AuthZ, blast radius, failure impact on C-I-A |
 
@@ -343,8 +343,8 @@ Each persona ships with a built-in default LLM model chosen for its scope:
 
 | Persona | Default model | Rationale |
 |---|---|---|
-| `principal` | `github-copilot/claude-opus-4.6` | Broad system review needs maximum reasoning depth |
-| `design` | `github-copilot/claude-opus-4.6` | Formal verdict needs strong judgment |
+| `principal` | `github-copilot/claude-opus-4.8` | Broad system review needs maximum reasoning depth |
+| `design` | `github-copilot/claude-opus-4.8` | Formal verdict needs strong judgment |
 | `complexity` | `github-copilot/claude-sonnet-4.6` | Focused audit — Sonnet is fast and sufficient |
 | `security` | `github-copilot/claude-sonnet-4.6` | Focused audit — Sonnet is fast and sufficient |
 

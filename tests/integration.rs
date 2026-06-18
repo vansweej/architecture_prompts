@@ -127,7 +127,7 @@ fn dry_run_principal_contains_opus_model() {
     assert!(output.status.success());
     let stdout = String::from_utf8_lossy(&output.stdout);
     assert!(
-        stdout.contains("model: github-copilot/claude-opus-4.6"),
+        stdout.contains("model: github-copilot/claude-opus-4.8"),
         "principal must default to opus model, got:\n{stdout}"
     );
 }

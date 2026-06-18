@@ -659,9 +659,9 @@ mod tests {
     #[test]
     fn moderator_content_contains_correct_model() {
         let reports: Vec<PeerReport<'_>> = vec![];
-        let model = "github-copilot/claude-opus-4.6";
+        let model = "github-copilot/claude-opus-4.8";
         let content = generate_moderator_agent(&reports, model, None);
-        assert!(content.contains("model: github-copilot/claude-opus-4.6"));
+        assert!(content.contains("model: github-copilot/claude-opus-4.8"));
     }
 
     #[test]

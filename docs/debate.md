@@ -286,7 +286,7 @@ on the two known placeholder strings.
 
 The moderator receives all eight reports inline. With reports averaging ~2,000
 tokens each, the input is roughly 16,000–40,000 tokens depending on report
-verbosity. This fits comfortably within the context window of `claude-opus-4.6`
+verbosity. This fits comfortably within the context window of `claude-opus-4.8`
 (the moderator's default model).
 
 If reports are significantly longer than expected, future versions may add a

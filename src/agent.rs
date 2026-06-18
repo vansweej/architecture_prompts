@@ -329,9 +329,9 @@ mod tests {
         let content = generate_agent_content(
             ArchitectType::Principal,
             PermissionMode::ReadOnly,
-            "github-copilot/claude-opus-4.6",
+            "github-copilot/claude-opus-4.8",
         );
-        assert!(content.contains("model: github-copilot/claude-opus-4.6"));
+        assert!(content.contains("model: github-copilot/claude-opus-4.8"));
     }
 
     #[test]
@@ -339,9 +339,9 @@ mod tests {
         let content = generate_agent_content(
             ArchitectType::Design,
             PermissionMode::Full,
-            "github-copilot/claude-opus-4.6",
+            "github-copilot/claude-opus-4.8",
         );
-        assert!(content.contains("model: github-copilot/claude-opus-4.6"));
+        assert!(content.contains("model: github-copilot/claude-opus-4.8"));
     }
 
     #[test]
@@ -349,9 +349,9 @@ mod tests {
         let content = generate_agent_content(
             ArchitectType::Principal,
             PermissionMode::Review,
-            "github-copilot/claude-opus-4.6",
+            "github-copilot/claude-opus-4.8",
         );
-        assert!(content.contains("model: github-copilot/claude-opus-4.6"));
+        assert!(content.contains("model: github-copilot/claude-opus-4.8"));
     }
 
     #[test]

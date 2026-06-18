@@ -237,7 +237,7 @@ A new CLI flag `--debate` (or subcommand) that orchestrates the full pipeline. I
 ```
 architecture_prompts --debate              # full two-round debate
 architecture_prompts --debate --rounds 1   # Round 1 only (equivalent to running all four --review)
-architecture_prompts --debate --model github-copilot/claude-opus-4.6  # override model for all agents
+architecture_prompts --debate --model github-copilot/claude-opus-4.8  # override model for all agents
 ```
 
 ### Round-aware agent file generation

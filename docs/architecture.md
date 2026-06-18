@@ -266,8 +266,8 @@ Each persona ships with a built-in default LLM model. The model is written to th
 
 | Persona | Default model | Rationale |
 |---|---|---|
-| `principal` | `github-copilot/claude-opus-4.6` | Broad system review needs maximum reasoning depth |
-| `design` | `github-copilot/claude-opus-4.6` | Formal verdict needs strong judgment |
+| `principal` | `github-copilot/claude-opus-4.8` | Broad system review needs maximum reasoning depth |
+| `design` | `github-copilot/claude-opus-4.8` | Formal verdict needs strong judgment |
 | `complexity` | `github-copilot/claude-sonnet-4.6` | Focused audit — Sonnet is fast and sufficient |
 | `security` | `github-copilot/claude-sonnet-4.6` | Focused audit — Sonnet is fast and sufficient |
 

@@ -67,8 +67,8 @@ impl ArchitectType {
     /// This default can be overridden at invocation time with `--model`.
     pub fn default_model(self) -> &'static str {
         match self {
-            Self::Principal => "github-copilot/claude-opus-4.6",
-            Self::Design => "github-copilot/claude-opus-4.6",
+            Self::Principal => "github-copilot/claude-opus-4.8",
+            Self::Design => "github-copilot/claude-opus-4.8",
             Self::Complexity => "github-copilot/claude-sonnet-4.6",
             Self::Security => "github-copilot/claude-sonnet-4.6",
         }
@@ -121,7 +121,7 @@ impl DebateRole {    /// Returns the opencode agent name for this role.
     /// must reason about contested claims carefully — Opus is the right choice.
     pub fn default_model(self) -> &'static str {
         match self {
-            Self::Moderator => "github-copilot/claude-opus-4.6",
+            Self::Moderator => "github-copilot/claude-opus-4.8",
         }
     }
 
@@ -218,11 +218,11 @@ mod tests {
     fn principal_and_design_use_opus() {
         assert_eq!(
             ArchitectType::Principal.default_model(),
-            "github-copilot/claude-opus-4.6"
+            "github-copilot/claude-opus-4.8"
         );
         assert_eq!(
             ArchitectType::Design.default_model(),
-            "github-copilot/claude-opus-4.6"
+            "github-copilot/claude-opus-4.8"
         );
     }
 
@@ -254,7 +254,7 @@ mod tests {
     fn moderator_default_model_is_opus() {
         assert_eq!(
             DebateRole::Moderator.default_model(),
-            "github-copilot/claude-opus-4.6"
+            "github-copilot/claude-opus-4.8"
         );
     }
 

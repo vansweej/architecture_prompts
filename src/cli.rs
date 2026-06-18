@@ -40,7 +40,7 @@ pub struct Cli {
 
     /// Override the default LLM model for this persona.
     ///
-    /// Format: provider/model (e.g., github-copilot/claude-opus-4.6).
+    /// Format: provider/model (e.g., github-copilot/claude-opus-4.8).
     /// If omitted, each persona uses its built-in default model.
     #[arg(long, short = 'm')]
     pub model: Option<String>,
@@ -167,8 +167,8 @@ mod tests {
 
     #[test]
     fn parses_model_long_flag() {
-        let cli = parse(&["principal", "--model", "github-copilot/claude-opus-4.6"]).unwrap();
-        assert_eq!(cli.model.as_deref(), Some("github-copilot/claude-opus-4.6"));
+        let cli = parse(&["principal", "--model", "github-copilot/claude-opus-4.8"]).unwrap();
+        assert_eq!(cli.model.as_deref(), Some("github-copilot/claude-opus-4.8"));
     }
 
     #[test]
